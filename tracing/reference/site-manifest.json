@@ -1,6 +1,6 @@
 {
   "$id": "https://schemas.antora.org/site-manifest/1-0-0/draft-01",
-  "generated": "2026-12-09T21:53:31.161Z",
+  "generated": "2026-12-09T21:56:15.725Z",
   "url": "https://docs.micrometer.io/tracing/reference",
   "components": {
     "tracing": {
