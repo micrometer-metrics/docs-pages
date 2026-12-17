@@ -1,11 +1,11 @@
 {
   "$id": "https://schemas.antora.org/site-manifest/1-0-0/draft-01",
-  "generated": "2026-12-15T21:41:18.404Z",
+  "generated": "2026-12-17T19:49:08.359Z",
   "url": "https://docs.micrometer.io/tracing/reference",
   "components": {
     "tracing": {
       "title": "Micrometer Tracing",
-      "latest": "1.8.0",
+      "latest": "1.8.1",
       "versions": {
         "1.9.0": {
           "prerelease": true,
@@ -54,9 +54,9 @@
             }
           ]
         },
-        "1.8.1": {
+        "1.8.2": {
           "prerelease": true,
-          "displayVersion": "1.8.1-SNAPSHOT",
+          "displayVersion": "1.8.2-SNAPSHOT",
           "url": "/1.8-SNAPSHOT/index.html",
           "pages": [
             {
@@ -101,7 +101,7 @@
             }
           ]
         },
-        "1.8.0": {
+        "1.8.1": {
           "url": "/index.html",
           "pages": [
             {
@@ -146,9 +146,9 @@
             }
           ]
         },
-        "1.7.4": {
+        "1.7.5": {
           "prerelease": true,
-          "displayVersion": "1.7.4-SNAPSHOT",
+          "displayVersion": "1.7.5-SNAPSHOT",
           "url": "/1.7-SNAPSHOT/index.html",
           "pages": [
             {
@@ -188,7 +188,7 @@
             }
           ]
         },
-        "1.7.3": {
+        "1.7.4": {
           "url": "/1.7/index.html",
           "pages": [
             {
@@ -228,9 +228,9 @@
             }
           ]
         },
-        "1.6.10": {
+        "1.6.11": {
           "prerelease": true,
-          "displayVersion": "1.6.10-SNAPSHOT",
+          "displayVersion": "1.6.11-SNAPSHOT",
           "url": "/1.6-SNAPSHOT/index.html",
           "pages": [
             {
@@ -270,7 +270,7 @@
             }
           ]
         },
-        "1.6.9": {
+        "1.6.10": {
           "url": "/1.6/index.html",
           "pages": [
             {
