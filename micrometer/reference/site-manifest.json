@@ -1,11 +1,11 @@
 {
   "$id": "https://schemas.antora.org/site-manifest/1-0-0/draft-01",
-  "generated": "2026-12-16T06:09:40.229Z",
+  "generated": "2026-12-17T19:26:46.490Z",
   "url": "https://docs.micrometer.io/micrometer/reference",
   "components": {
     "micrometer": {
       "title": "Micrometer",
-      "latest": "1.18.0",
+      "latest": "1.18.1",
       "versions": {
         "1.19.0": {
           "prerelease": true,
@@ -368,9 +368,9 @@
             }
           ]
         },
-        "1.18.1": {
+        "1.18.2": {
           "prerelease": true,
-          "displayVersion": "1.18.1-SNAPSHOT",
+          "displayVersion": "1.18.2-SNAPSHOT",
           "url": "/1.18-SNAPSHOT/index.html",
           "pages": [
             {
@@ -729,7 +729,7 @@
             }
           ]
         },
-        "1.18.0": {
+        "1.18.1": {
           "url": "/index.html",
           "pages": [
             {
@@ -1088,9 +1088,9 @@
             }
           ]
         },
-        "1.17.4": {
+        "1.17.5": {
           "prerelease": true,
-          "displayVersion": "1.17.4-SNAPSHOT",
+          "displayVersion": "1.17.5-SNAPSHOT",
           "url": "/1.17-SNAPSHOT/index.html",
           "pages": [
             {
@@ -1454,7 +1454,7 @@
             }
           ]
         },
-        "1.17.3": {
+        "1.17.4": {
           "url": "/1.17/index.html",
           "pages": [
             {
@@ -1818,9 +1818,9 @@
             }
           ]
         },
-        "1.16.10": {
+        "1.16.11": {
           "prerelease": true,
-          "displayVersion": "1.16.10-SNAPSHOT",
+          "displayVersion": "1.16.11-SNAPSHOT",
           "url": "/1.16-SNAPSHOT/index.html",
           "pages": [
             {
@@ -2184,7 +2184,7 @@
             }
           ]
         },
-        "1.16.9": {
+        "1.16.10": {
           "url": "/1.16/index.html",
           "pages": [
             {

@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="../_/css/vendor/asciidoctor-tabs.css">
 
     <meta name="antora-ui-version" content="008f3e9bb4d53d3937a881333fe4f766c80f859d"> 
-    <meta name="version" content="1.18.0">
+    <meta name="version" content="1.18.1">
     <meta name="component" content="micrometer">
     <meta name="latest-version" content="true">
     <link rel="icon" href="../_/img/favicon.ico" type="image/vnd.microsoft.icon">
@@ -101,14 +101,14 @@
 }(localStorage && localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)') && 'dark'))
 </script>
 <div class="body">
-<div class="nav-container" data-component="micrometer" data-version="1.18.0">
+<div class="nav-container" data-component="micrometer" data-version="1.18.1">
   <aside class="nav">
     <div class="panels">
       <div class="nav-panel-menu is-active" data-panel="menu">
         <nav class="nav-menu">
 <div class="context">
   <span class="title">Micrometer</span>
-  <span class="version">1.18.0</span>
+  <span class="version">1.18.1</span>
   <button class="browse-version" id="browse-version">
     <svg
       height="24px"
@@ -405,7 +405,7 @@
       <div class="toc-menu"></div>
     </div>
     <div class="sidebar-links">
-        <a href="https://github.com/micrometer-metrics/micrometer/blob/v1.18.0/docs/modules/ROOT/pages/observation/projects.adoc">
+        <a href="https://github.com/micrometer-metrics/micrometer/blob/v1.18.1/docs/modules/ROOT/pages/observation/projects.adoc">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             height="24"
@@ -520,7 +520,7 @@
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">JDK Http Client</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/micrometer-metrics/micrometer/blob/main/micrometer-core/src/main/java11/io/micrometer/core/instrument/binder/jdk/MicrometerHttpClient.java">Repo</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/micrometer-metrics/micrometer/blob/main/micrometer-java11/src/main/java/io/micrometer/java11/instrument/binder/jdk/MicrometerHttpClient.java">Repo</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Jersey</p></td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Retrofit</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/square/retrofit/issues/3930">Issue (done via OkHttp instrumentation)</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/lysine-dev/retrofit/issues/3930">Issue (done via OkHttp instrumentation)</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">RSocket</p></td>
@@ -592,11 +592,11 @@
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Amqp</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-amqp/docs/current/reference/html/index.html#observation">Docs</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-amqp/reference/appendix/micrometer.html">Docs</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Batch</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-batch/docs/current/reference/html/monitoring-and-metrics.html#tracing">Docs</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-batch/reference/spring-batch-observability/micrometer.html">Docs</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Cloud CircuitBreaker</p></td>
@@ -604,7 +604,7 @@
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Cloud Config</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-cloud-config/docs/current/reference/html/#observability">Docs</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-cloud-config/reference/observability.html">Docs</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Cloud Function</p></td>
@@ -612,15 +612,15 @@
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Cloud Gateway</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/spring-cloud/spring-cloud-gateway/tree/main/spring-cloud-gateway-server/src/main/java/org/springframework/cloud/gateway/filter/headers/observation">Repo</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/spring-cloud/spring-cloud-gateway/tree/main/spring-cloud-gateway-server-webflux/src/main/java/org/springframework/cloud/gateway/filter/headers/observation">Repo</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Cloud OpenFeign</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-cloud-openfeign/docs/current/reference/html/#micrometer-support">Docs</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-cloud-openfeign/reference/spring-cloud-openfeign.html#micrometer-support">Docs</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Cloud Task</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-cloud-task/docs/current/reference/html/#enabling-observations-for-applicationrunner-and-commandlinerunner">Docs</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-cloud-task/reference/features.html#enabling-observations-for-applicationrunner-and-commandlinerunner">Docs</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Cloud Vault</p></td>
@@ -628,11 +628,11 @@
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Data Cassandra</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-data/cassandra/docs/current/reference/html/#cassandra.observability">Docs</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-data/cassandra/reference/observability.html">Docs</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Data MongoDB</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-data/mongodb/docs/current/reference/html/#mongodb.observability">Docs</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-data/mongodb/reference/observability/observability.html">Docs</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Data Redis</p></td>
@@ -640,7 +640,7 @@
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring GraphQL</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-graphql/docs/current/reference/html/#observability">Docs</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-graphql/reference/observability.html">Docs</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Integration</p></td>
@@ -652,7 +652,7 @@
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Modulith</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-modulith/docs/current/reference/html/#observability">Docs</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-modulith/reference/production-ready.html#observability">Docs</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring MVC</p></td>
@@ -660,7 +660,7 @@
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Pulsar</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-pulsar/docs/current/reference/html/#micrometer">Docs</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://docs.spring.io/spring-pulsar/reference/reference/observability.html">Docs</a></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Spring Security</p></td>
@@ -704,17 +704,17 @@
                           <ul class="versions">
   <li class="version">
     <a href="projects.html">
-      1.18.0
+      1.18.1
     </a>
   </li>
   <li class="version">
     <a href="../1.17/observation/projects.html">
-      1.17.3
+      1.17.4
     </a>
   </li>
   <li class="version">
     <a href="../1.16/observation/projects.html">
-      1.16.9
+      1.16.10
     </a>
   </li>
   <li class="version">
@@ -753,17 +753,17 @@
   </li>
   <li class="version">
     <a href="../1.18-SNAPSHOT/observation/projects.html">
-      1.18.1-SNAPSHOT
+      1.18.2-SNAPSHOT
     </a>
   </li>
   <li class="version">
     <a href="../1.17-SNAPSHOT/observation/projects.html">
-      1.17.4-SNAPSHOT
+      1.17.5-SNAPSHOT
     </a>
   </li>
   <li class="version">
     <a href="../1.16-SNAPSHOT/observation/projects.html">
-      1.16.10-SNAPSHOT
+      1.16.11-SNAPSHOT
     </a>
   </li>
   <li class="version">
@@ -848,6 +848,6 @@
 <script src="https://unpkg.com/hotkeys-js/dist/hotkeys.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/algoliasearch@4.17.0/dist/algoliasearch-lite.umd.js" integrity="sha256-Lf9DrpGmcRip6OQzbcL6lnvNmoZNSKpyQX5pMlwatWE=" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/instantsearch.js@4.54.1/dist/instantsearch.production.min.js" integrity="sha256-xYsZPDeNjYNTBWLvqD2Lxe98hOxcDgOHyMPfz4tVAbk=" crossorigin="anonymous"></script>
-<script async id="search-script" src="../_/js/vendor/search.js" data-app-id="R3TXPRVDPR" data-api-key="cbcaa86034c1961b2c0c73bd0c274862" data-index-name="micrometer" data-stylesheet="../_/css/vendor/search.css" data-page-version="1.18.0" data-page-component="micrometer"></script>
+<script async id="search-script" src="../_/js/vendor/search.js" data-app-id="R3TXPRVDPR" data-api-key="cbcaa86034c1961b2c0c73bd0c274862" data-index-name="micrometer" data-stylesheet="../_/css/vendor/search.css" data-page-version="1.18.1" data-page-component="micrometer"></script>
   </body>
 </html>
